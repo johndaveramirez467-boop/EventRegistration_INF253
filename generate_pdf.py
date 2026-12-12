@@ -124,7 +124,7 @@ def generate_pdf(filename):
 
         [Paragraph("<b>1. Valid name & email</b>", table_cell),
          Paragraph("Details screen shows 'Registered: ' with name and email.", table_cell),
-         Paragraph("Successfully displayed 'Registered: John Dave Ramirez' and 'ramirezjd@nu.edu.ph'.", table_cell),
+         Paragraph("Successfully displayed 'Registered: John Dave Ramirez' and 'johndaveramirez467@gmail.com'.", table_cell),
          Paragraph("<font color='#008080'><b>PASS</b></font>", table_cell)],
 
         [Paragraph("<b>2. Blank name/email</b>", table_cell),
